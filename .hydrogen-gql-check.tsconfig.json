@@ -1,0 +1,23 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "plugins": [
+      {
+        "name": "gql.tada/ts-plugin",
+        "trackFieldUsage": false,
+        "schemas": [
+          {
+            "name": "storefront",
+            "schema": "./node_modules/@shopify/hydrogen/dist/storefront.schema.json",
+            "tadaOutputLocation": "storefront-graphql-env.d.ts"
+          },
+          {
+            "name": "customer-account",
+            "schema": "./node_modules/@shopify/hydrogen/dist/customer-account.schema.json",
+            "tadaOutputLocation": "customer-account-graphql-env.d.ts"
+          }
+        ]
+      }
+    ]
+  }
+}
